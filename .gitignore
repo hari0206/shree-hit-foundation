@@ -1,0 +1,11 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+
+# Staged build output from GitHub Actions
+_site/
+
+# Local scratch notes (remove line if you want to track etc.txt)
+etc.txt
