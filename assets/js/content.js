@@ -19,7 +19,7 @@ window.SHREE_HIT_CONTENT = {
     name: "Shree Hit Foundation",
     hindiName: "श्री हित",
     tagline: "Nine commitments. One purpose.",
-    region: "Uttar Pradesh, India",
+    region: "Sitapur, Uttar Pradesh, India",
     logoPath: "assets/images/shree-hit-emblem.jpg",
     wordmarkPath: "assets/images/shree-hit-wordmark.jpg",
     // Replace with official registration / legal details once finalized
@@ -383,7 +383,7 @@ window.SHREE_HIT_CONTENT = {
       "Whether you represent a public department, a medical volunteer team for Mangal Hit, a community organisation, or a supporter who wants to know where resources go—we welcome your message.",
     details: {
       addressLabel: "Field & Registered Office",
-      address: "[Street / Locality, City, Uttar Pradesh — PIN Code]",
+      address: "Vill. & Post Navinagar, Tehsil Laharpur, District Sitapur, Uttar Pradesh — 261135",
       emailLabel: "Email",
       email: "contact@shreehitfoundation.org",
       phoneLabel: "Phone",
