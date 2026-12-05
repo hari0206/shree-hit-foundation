@@ -7,5 +7,6 @@ desktop.ini
 # Staged build output from GitHub Actions
 _site/
 
-# Local scratch notes (remove line if you want to track etc.txt)
+# Local scratch notes & source PDFs (not needed in public website repo)
 etc.txt
+*.pdf
