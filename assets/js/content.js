@@ -300,13 +300,13 @@ window.SHREE_HIT_CONTENT = {
     eyebrow: "Gallery & Stories",
     headline: "Moments from the field, told with dignity.",
     intro:
-      "Illustrative field dispatches representing our active and planned work in Uttar Pradesh. Replace these sample entries with verified local photographs, camp logs, and community voices in assets/js/content.js.",
+      "Illustrative field dispatches representing our work across Navinagar, Laharpur, and surrounding villages of Sitapur district, Uttar Pradesh. Replace these sample entries with verified local photographs and camp logs in assets/js/content.js.",
     featuredStory: {
       tag: "Sample Field Dispatch · Mangal Hit",
       title: "Tuesday mornings under the shade canopy: catching silent illness early.",
       excerpt:
         "Before a fever or untreated blood pressure forces a family into debt at a distant clinic, a Tuesday Mangal Hit camp brings basic screening, a doctor’s unhurried attention, and confidential follow-up within walking distance.",
-      meta: "Health Pillar · Replace with District / Village Name",
+      meta: "Health Pillar · Navinagar & Laharpur, District Sitapur",
       image: "assets/images/initiative-mangal-hit.jpg",
       imageAlt: "Mangal Hit Tuesday free health camp checkup in a rural Uttar Pradesh village",
       fullStory:
@@ -319,7 +319,7 @@ window.SHREE_HIT_CONTENT = {
         title: "Morning Reading Circles",
         caption:
           "Helping early-grade learners read with understanding and build confidence in foundational numeracy.",
-        location: "[Village / Block Placeholder, UP]",
+        location: "Laharpur, District Sitapur, UP",
         image: "assets/images/hero-learning.jpg",
         imageAlt: "Children reading storybooks together in a village courtyard"
       },
@@ -329,7 +329,7 @@ window.SHREE_HIT_CONTENT = {
         title: "Setting Up at Dawn",
         caption:
           "Community volunteers preparing patient registration logs and vitals kits before Tuesday clinic hours open.",
-        location: "[Camp Venue Placeholder, UP]",
+        location: "Navinagar, Laharpur Tehsil, Sitapur",
         image: "assets/images/story-village-camp.jpg",
         imageAlt: "Volunteers setting up a rural health camp registration table under a tree"
       },
@@ -339,7 +339,7 @@ window.SHREE_HIT_CONTENT = {
         title: "Safe, Nourished Childhoods",
         caption:
           "Supporting hygiene habits, nutrition awareness, and joyful early learning alongside local Anganwadi centres.",
-        location: "[Anganwadi Cluster Placeholder, UP]",
+        location: "Akbarpur, Laharpur, Sitapur",
         image: "assets/images/story-child-welfare.jpg",
         imageAlt: "Children washing hands and smiling before a meal in a rural courtyard"
       },
@@ -349,7 +349,7 @@ window.SHREE_HIT_CONTENT = {
         title: "Skills Built for Local Demand",
         caption:
           "Collective workshops connecting women’s craftsmanship and enterprise planning to reliable household income.",
-        location: "[SHG Collective Placeholder, UP]",
+        location: "Andesh Nagar, District Sitapur, UP",
         image: "assets/images/initiative-livelihood.jpg",
         imageAlt: "Women collaborating in a community tailoring and craft workspace"
       },
@@ -359,7 +359,7 @@ window.SHREE_HIT_CONTENT = {
         title: "Soil, Water & Living Trees",
         caption:
           "Practical farmer-to-farmer conversations on soil health, water conservation, and protecting village greenery.",
-        location: "[Gram Panchayat Placeholder, UP]",
+        location: "Ania Kalan, Laharpur, Sitapur",
         image: "assets/images/initiative-land-life.jpg",
         imageAlt: "Farmer inspecting crops and young trees in morning light"
       },
@@ -369,7 +369,7 @@ window.SHREE_HIT_CONTENT = {
         title: "Listening First",
         caption:
           "Taking time on village verandas to understand family needs before designing any intervention.",
-        location: "[Field Office Placeholder, UP]",
+        location: "Basantpur, District Sitapur, UP",
         image: "assets/images/about-community.jpg",
         imageAlt: "Community health worker speaking with women on a village veranda"
       }
